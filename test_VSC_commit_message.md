@@ -1,0 +1,1 @@
+using 'git commit' without any option
